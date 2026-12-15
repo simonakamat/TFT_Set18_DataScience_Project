@@ -1,0 +1,6 @@
+model,features,cv_auc,test_roc_auc,test_pr_auc,lift_top10,recall_top20,brier
+Rule: fewer games last week,1,-,0.823,0.418,3.448,0.567,
+Logistic regression (activity only),9,0.859 ± 0.036,0.838,0.448,3.448,0.567,0.207
+Logistic regression (all features),27,0.849 ± 0.040,0.777,0.298,2.099,0.448,0.223
+Gradient boosting (all features),27,0.839 ± 0.059,0.817,0.527,3.748,0.567,0.109
+Random forest (all features),27,0.883 ± 0.029,0.861,0.522,3.298,0.612,0.118

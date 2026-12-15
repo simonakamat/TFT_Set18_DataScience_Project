@@ -1,0 +1,24 @@
+# raw data (large, contains Riot IDs)
+data/*.db
+data/*.db-*
+data/players.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Tableau temp, backup and extract files
+tableau/.~*
+*.twbr
+*.hyper
+*.tde
+
+# personal working notes (not part of the project)
+docs/resume_bullets.md
+docs/tableau_dashboard_guide.md
+
+# scratch
+.DS_Store
+_incoming/
+_to_delete/
